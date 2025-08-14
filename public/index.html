@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <title>CirmiReach</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-900 text-white p-4">
+    <div class="flex justify-between items-center mb-6">
+        <h1 class="text-3xl font-bold">🚀 CirmiReach</h1>
+        <div id="clock" class="text-xl"></div>
+        <button id="themeToggle" class="border px-2 py-1 rounded">🌙/☀️</button>
+    </div>
+
+    <div id="groups" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+
+    <div class="mt-6">
+        <input type="text" id="newGroupName" placeholder="New group name" class="text-black p-1">
+        <button id="addGroupBtn" class="bg-green-500 px-2 py-1 rounded">+ Group</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
